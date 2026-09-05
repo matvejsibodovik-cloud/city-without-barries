@@ -44,14 +44,14 @@
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
         attribution: '&copy; OpenStreetMap contributors'
     }).addTo(map);
+const marker = L.marker([55.663740, 37.644603]).addTo(map);
 
-    const marker = L.marker([55.751244, 37.618423]).addTo(map);
+marker.bindPopup(`
+    <b>Детская поликлиника</b>
 
-    marker.bindPopup(`
-        <b>Тестовый объект</b>
-
-        Доступность: 75/100
-    `);
+    Доступность: пока не оценена
+`);
+    
 </script>
 
 </body>

@@ -93,7 +93,9 @@ park.bindPopup(`
 
     Доступность: пока не оценена
 `);
-   
+   const park2 = L.marker([55.671358, 37.648697], {
+    icon: parkIcon
+}).addTo(map);
 park2.bindPopup(`
     <div style="font-family: Arial; min-width: 220px;">
         <h3>Парк Жужа</h3>

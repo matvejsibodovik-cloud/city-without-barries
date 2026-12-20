@@ -44,14 +44,27 @@
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
         attribution: '&copy; OpenStreetMap contributors'
     }).addTo(map);
+
 const marker = L.marker([55.663740, 37.644603]).addTo(map);
 
 marker.bindPopup(`
-    <b>ГБУЗ Детская городская поликлиника № 91
-Детская поликлиника</b>
+    <div style="font-family: Arial; min-width: 220px;">
+        <h3>Детская городская поликлиника №91</h3>
+        <hr>
 
-    Доступность: пока не оценена
+        <p>✅ Пандус: есть</p>
+        <p>✅ Лифт: есть</p>
+        <p>✅ Вход без ступеней: да</p>
+        <p>✅ Доступность территории: хорошая</p>
+        <p>✅ Покрытие дорожек: хорошее</p>
+
+        <hr>
+        <b style="color: green;">
+            Объект доступен
+        </b>
+    </div>
 `);
+
     const parkIcon = L.divIcon({
     className: '',
     html: `
